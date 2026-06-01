@@ -1,0 +1,49 @@
+{
+  "name": "mbf-codec",
+  "version": "1.0.0",
+  "description": "Microsoft Binary Format (MBF) ⇄ IEEE-754 codec — GW-BASIC/QuickBASIC MKI$/MKS$/MKD$ and CVI/CVS/CVD. Zero dependencies, ESM.",
+  "type": "module",
+  "main": "index.js",
+  "module": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/mbf-codec.test.js"
+  },
+  "keywords": [
+    "mbf",
+    "microsoft-binary-format",
+    "gw-basic",
+    "gwbasic",
+    "quickbasic",
+    "basica",
+    "MKS$",
+    "MKD$",
+    "MKI$",
+    "CVS",
+    "CVD",
+    "CVI",
+    "ieee-754",
+    "binary",
+    "legacy",
+    "codec"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kpasupa/mbf-codec.git"
+  },
+  "homepage": "https://github.com/kpasupa/mbf-codec#readme",
+  "bugs": {
+    "url": "https://github.com/kpasupa/mbf-codec/issues"
+  },
+  "license": "MIT",
+  "author": "kpasupa",
+  "sideEffects": false
+}
